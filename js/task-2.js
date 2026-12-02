@@ -4,6 +4,9 @@
         for (const item of days) {
             results += item.calories;
     }
+        if (days.length === 0) {
+            return 0;
+        }
     return results / days.length;
 }
 
